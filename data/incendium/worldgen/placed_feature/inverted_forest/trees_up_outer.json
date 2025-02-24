@@ -24,12 +24,12 @@
         {
           "height": {
             "type": "minecraft:clamped_normal",
-            "value": {
+            
               "min_inclusive": 2,
               "max_inclusive": 15,
               "mean": 3,
               "deviation": 6
-            }
+            
           },
           "provider": {
             "type": "minecraft:simple_state_provider",
@@ -78,10 +78,10 @@
       "type": "minecraft:random_offset",
       "xz_spread": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": -7,
           "max_inclusive": 7
-        }
+        
       },
       "y_spread": 0
     },

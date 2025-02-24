@@ -10,10 +10,10 @@
       "vegetation_chance": 1,
       "xz_radius": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 0,
           "max_inclusive": 0
-        }
+        
       },
       "replaceable": "#minecraft:base_stone_nether",
       "ground_state": {

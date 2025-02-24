@@ -9,10 +9,10 @@
     "vegetation_chance": 0.3,
     "xz_radius": {
       "type": "minecraft:uniform",
-      "value": {
+      
         "min_inclusive": 2,
         "max_inclusive": 6
-      }
+      
     },
     "replaceable": "#incendium:smooth_basalt_only",
     "ground_state": {

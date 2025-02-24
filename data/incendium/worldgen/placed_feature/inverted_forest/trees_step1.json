@@ -46,12 +46,12 @@
         {
           "height": {
             "type": "minecraft:clamped_normal",
-            "value": {
+            
               "min_inclusive": 11,
               "max_inclusive": 90,
               "mean": 14,
               "deviation": 28
-            }
+            
           },
           "provider": {
             "type": "minecraft:simple_state_provider",

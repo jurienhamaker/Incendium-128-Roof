@@ -10,10 +10,10 @@
       "vegetation_chance": 1,
       "xz_radius": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 2,
           "max_inclusive": 4
-        }
+        
       },
       "replaceable": "#incendium:dunes",
       "ground_state": {
@@ -155,10 +155,10 @@
               {
                 "height": {
                   "type": "minecraft:biased_to_bottom",
-                  "value": {
+                  
                     "min_inclusive": 1,
                     "max_inclusive": 3
-                  }
+                  
                 },
                 "provider": {
                   "type": "minecraft:noise_provider",

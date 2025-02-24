@@ -1,9 +1,10 @@
 {
     "pack": {
-        "pack_format": 15,
+        "pack_format": 48,
+        "id": "incendium",
         "supported_formats": [
-            15,
-            26
+            48,
+            61
         ],
         "description": [
             {
@@ -23,8 +24,12 @@
     "overlays": {
         "entries": [
             {
-                "formats": 18,
-                "directory": "1-20-2-overlay"
+                "formats": 57,
+                "directory": "1-21-2-overlay"
+            },
+            {
+                "formats": 61,
+                "directory": "1-21-4-overlay"
             }
         ]
     }

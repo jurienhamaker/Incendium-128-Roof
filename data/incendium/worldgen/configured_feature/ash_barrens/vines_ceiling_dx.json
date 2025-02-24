@@ -4,10 +4,10 @@
     "surface": "ceiling",
     "depth": {
       "type": "minecraft:uniform",
-      "value": {
+      
         "min_inclusive": 1,
         "max_inclusive": 2
-      }
+      
     },
     "vertical_range": 2,
     "extra_bottom_block_chance": 0.1,
@@ -15,10 +15,10 @@
     "vegetation_chance": 0.5,
     "xz_radius": {
       "type": "minecraft:uniform",
-      "value": {
+      
         "min_inclusive": 1,
         "max_inclusive": 2
-      }
+      
     },
     "replaceable": "#incendium:smooth_basalt_only",
     "ground_state": {
@@ -133,30 +133,30 @@
                           "weight": 50,
                           "data": {
                             "type": "minecraft:biased_to_bottom",
-                            "value": {
+                            
                               "min_inclusive": 4,
                               "max_inclusive": 18
-                            }
+                            
                           }
                         },
                         {
                           "weight": 20,
                           "data": {
                             "type": "minecraft:biased_to_bottom",
-                            "value": {
+                            
                               "min_inclusive": 9,
                               "max_inclusive": 23
-                            }
+                            
                           }
                         },
                         {
                           "weight": 10,
                           "data": {
                             "type": "minecraft:biased_to_bottom",
-                            "value": {
+                            
                               "min_inclusive": 13,
                               "max_inclusive": 49
-                            }
+                            
                           }
                         }
                       ]
@@ -175,10 +175,10 @@
                       "property": "age",
                       "values": {
                         "type": "minecraft:biased_to_bottom",
-                        "value": {
+                        
                           "min_inclusive": 17,
                           "max_inclusive": 23
-                        }
+                        
                       },
                       "source": {
                         "type": "minecraft:simple_state_provider",

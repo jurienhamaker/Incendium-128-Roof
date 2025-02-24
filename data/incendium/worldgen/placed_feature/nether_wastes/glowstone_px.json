@@ -42,10 +42,10 @@
               {
                 "height": {
                   "type": "minecraft:biased_to_bottom",
-                  "value": {
+                  
                     "min_inclusive": 1,
                     "max_inclusive": 14
-                  }
+                  
                 },
                 "provider": {
                   "type": "minecraft:simple_state_provider",
@@ -62,21 +62,21 @@
             "type": "minecraft:random_offset",
             "xz_spread": {
               "type": "minecraft:clamped_normal",
-              "value": {
+              
                 "min_inclusive": -9,
                 "max_inclusive": 9,
                 "mean": 0,
                 "deviation": 7
-              }
+              
             },
             "y_spread": {
               "type": "minecraft:clamped_normal",
-              "value": {
+              
                 "min_inclusive": -7,
                 "max_inclusive": 7,
                 "mean": 0,
                 "deviation": 5
-              }
+              
             }
           },
           {
@@ -178,17 +178,17 @@
       "type": "minecraft:random_offset",
       "xz_spread": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": -2,
           "max_inclusive": 2
-        }
+        
       },
       "y_spread": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 0,
           "max_inclusive": 0
-        }
+        
       }
     },
     {
@@ -306,20 +306,20 @@
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 50,
           "max_inclusive": 50
-        }
+        
       }
     },
     {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 50,
           "max_inclusive": 60
-        }
+        
       }
     }
   ]

@@ -9,10 +9,10 @@
     "vegetation_chance": 1,
     "xz_radius": {
       "type": "minecraft:biased_to_bottom",
-      "value": {
+      
         "min_inclusive": 1,
         "max_inclusive": 4
-      }
+      
     },
     "replaceable": "#incendium:bedrock",
     "ground_state": {

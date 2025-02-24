@@ -1,34 +1,27 @@
-modLoader = "javafml"
-loaderVersion = "[1,)"
-license = "Stardust Labs License"
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="Stardust Labs License"
+issueTrackerURL="https://github.com/Stardust-Labs-MC/Incendium/issues"
+
 [[mods]]
-modId = "incendium"
-version = "5.3.4"
-displayName = "Incendium"
-displayURL = "https://www.stardustlabs.net/"
-logoFile = "pack.png"
-authors = "Stardust Labs"
-description = "Incendium ~ Nether Expansion (v5.3.4 for 1.20-1.20.4)"
-
-[dependencies]
-[[dependencies.incendium]]
-modId = "forge"
-mandatory = false
-versionRange = "[40,)"
-ordering = "NONE"
-side = "BOTH"
+    modId="incendium"
+    version="5.4.3"
+    displayName="Incendium"
+    displayURL="https://www.stardustlabs.net/"
+    logoFile="pack.png"
+    authors="Stardust Labs"
+    credits="Starmute: Owner. catter1: Lead Developer. TheKingWhale: Builder. rx97: Developer. Rei_the_Goat: 1.21 Maintainer."
+    description="A nether biome overhaul combined with challenging structures to conquer, unique weapons to obtain, and tricky mobs to defeat."
 
 [[dependencies.incendium]]
-modId = "neoforge"
-mandatory = false
-versionRange = "[1,)"
-ordering = "NONE"
-side = "BOTH"
-
+    modId="forge"
+    mandatory=false
+    versionRange="[51,)"
+    ordering="NONE"
+    side="BOTH"
 [[dependencies.incendium]]
-modId = "minecraft"
-mandatory = true
-versionRange = "[1.20,)"
-ordering = "NONE"
-side = "BOTH"
-
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21,1.22)"
+    ordering="NONE"
+    side="BOTH"

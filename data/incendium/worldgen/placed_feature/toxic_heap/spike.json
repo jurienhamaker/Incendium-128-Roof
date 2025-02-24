@@ -10,10 +10,10 @@
       "vegetation_chance": 1,
       "xz_radius": {
         "type": "minecraft:uniform",
-        "value": {
+        
           "min_inclusive": 0,
           "max_inclusive": 2
-        }
+        
       },
       "replaceable": "#incendium:toxic_surface",
       "ground_state": {
@@ -185,10 +185,10 @@
               {
                 "height": {
                   "type": "minecraft:biased_to_bottom",
-                  "value": {
+                  
                     "min_inclusive": 1,
                     "max_inclusive": 3
-                  }
+                  
                 },
                 "provider": {
                   "type": "minecraft:noise_provider",

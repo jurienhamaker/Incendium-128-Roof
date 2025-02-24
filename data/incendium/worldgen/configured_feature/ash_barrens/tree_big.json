@@ -54,17 +54,17 @@
                 "type": "minecraft:jungle_foliage_placer",
                 "radius": {
                   "type": "minecraft:biased_to_bottom",
-                  "value": {
+                  
                     "min_inclusive": 0,
                     "max_inclusive": 0
-                  }
+                  
                 },
                 "offset": {
                   "type": "minecraft:uniform",
-                  "value": {
+                  
                     "min_inclusive": 1,
                     "max_inclusive": 1
-                  }
+                  
                 },
                 "height": 0
               },
@@ -126,17 +126,17 @@
                 "type": "minecraft:blob_foliage_placer",
                 "radius": {
                   "type": "minecraft:biased_to_bottom",
-                  "value": {
+                  
                     "min_inclusive": 0,
                     "max_inclusive": 0
-                  }
+                  
                 },
                 "offset": {
                   "type": "minecraft:uniform",
-                  "value": {
+                  
                     "min_inclusive": 0,
                     "max_inclusive": 0
-                  }
+                  
                 },
                 "height": 3
               },
@@ -197,17 +197,17 @@
             "type": "minecraft:blob_foliage_placer",
             "radius": {
               "type": "minecraft:biased_to_bottom",
-              "value": {
+              
                 "min_inclusive": 2,
                 "max_inclusive": 2
-              }
+              
             },
             "offset": {
               "type": "minecraft:uniform",
-              "value": {
+              
                 "min_inclusive": 2,
                 "max_inclusive": 2
-              }
+              
             },
             "height": 3
           },

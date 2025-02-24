@@ -4,10 +4,10 @@
     "surface": "ceiling",
     "depth": {
       "type": "minecraft:uniform",
-      "value": {
+      
         "min_inclusive": 3,
         "max_inclusive": 5
-      }
+      
     },
     "vertical_range": 7,
     "extra_bottom_block_chance": 0.1,
@@ -15,10 +15,10 @@
     "vegetation_chance": 1,
     "xz_radius": {
       "type": "minecraft:uniform",
-      "value": {
+      
         "min_inclusive": 1,
         "max_inclusive": 4
-      }
+      
     },
     "replaceable": "#incendium:basalt",
     "ground_state": {
