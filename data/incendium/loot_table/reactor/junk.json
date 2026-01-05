@@ -57,7 +57,7 @@
                 },
                 {
                     "type": "minecraft:item",
-                    "name": "chain",
+                    "name": "iron_chain",
                     "weight": 3,
                     "functions": [
                         {

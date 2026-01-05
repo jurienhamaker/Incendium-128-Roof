@@ -1,6 +1,6 @@
 scoreboard players set #hit in.fire_laser 1
 
-execute if entity @s[scores={in.shielding=..0}] run particle flash ^ ^ ^1
+execute if entity @s[scores={in.shielding=..0}] run particle flash{color:[255,255,255,0]} ^ ^ ^1
 execute if entity @s[scores={in.shielding=..0}] run effect give @s instant_damage
 
 execute if entity @s[scores={in.shielding=1..}] run playsound minecraft:item.shield.block master @s ~ ~ ~ 1 1.52

@@ -111,7 +111,7 @@ scoreboard players set $sentry_lives in.dummy 0
 scoreboard objectives add in.sentry_totems dummy
 
 # gamerules
-execute store result score %mob.griefing in.constants run gamerule mobGriefing
+execute store result score %mob.griefing in.constants run gamerule mob_griefing
 
 # technical load
 function incendium:technical/load

@@ -10,4 +10,4 @@ playsound item.trident.thunder player @a[distance=..16] ~ ~ ~ 2 .1
 
 summon lightning_bolt
 
-particle minecraft:flash ~ ~ ~ 0 0 0 10 10 force
+particle minecraft:flash{color:[255,255,255,0]} ~ ~ ~ 0 0 0 10 10 force

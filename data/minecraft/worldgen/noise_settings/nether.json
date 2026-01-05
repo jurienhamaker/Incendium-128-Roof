@@ -82,7 +82,7 @@
             "y_scale": 1,
             "type": "minecraft:noise"
         },
-        "initial_density_without_jaggedness": {
+        "preliminary_surface_level": {
             "argument1": 4,
             "argument2": {
                 "argument": {

@@ -7,7 +7,7 @@
       "translate":"incendium.advancement.misc.root.title","fallback":"Strange Biomes"
     },
     "description": {
-      "translate":"incendium.advancement.misc.root.desc","fallback":"Visit any Incendium biomes"
+      "translate":"incendium.advancement.misc.root.desc","fallback":"Visit any Incendium biome"
     },
     "frame": "task",
     "show_toast": true,
@@ -85,6 +85,16 @@
           }
         }
       }
+    },
+    "incendium:toxic_heap": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "biomes": "incendium:toxic_heap"
+          }
+        }
+      }
     }
   },
   "requirements": [
@@ -95,7 +105,9 @@
       "incendium:ash_barrens",
       "incendium:inverted_forest",
       "incendium:weeping_valley",
-      "incendium:volcanic_deltas"
+      "incendium:volcanic_deltas",
+      "incendium:toxic_heap"
+
     ]
   ]
 }

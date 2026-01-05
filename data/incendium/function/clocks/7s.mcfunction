@@ -14,7 +14,7 @@ execute as @e[type=slime,tag=in.toxic_slime,predicate=incendium:dimension/nether
 # other
 kill @e[type=arrow,tag=in.temp_arrow,nbt={inGround:1b}]
 
-execute store result score %mob.griefing in.constants run gamerule mobGriefing
+execute store result score %mob.griefing in.constants run gamerule mob_griefing
 
 tag @e[tag=laser] remove laser
 tag @e[tag=in.laser] remove in.laser
